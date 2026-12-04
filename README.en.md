@@ -8,10 +8,14 @@
 
 [Portfolio](https://kiwizitos.vercel.app)
 
+![Type](https://img.shields.io/badge/project-study-9B9B9B?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-02569B?style=flat-square)
 ![Status](https://img.shields.io/badge/status-finished%20prototype%20(2023)-6FCF97?style=flat-square)
 
 </div>
+
+> [!NOTE]
+> **Study project.** UI prototype built in 2023 to practice Flutter. The store and its data are fictional, and the app is not a product in use.
 
 ## What it is
 
