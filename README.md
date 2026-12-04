@@ -58,6 +58,10 @@ flutter run
 
 Para rodar numa versão atual do Flutter, é preciso atualizar o `sdk` do `pubspec.yaml` para o Dart 3 e ajustar as dependências.
 
+## Licença
+
+Código sob a [licença MIT](LICENSE): pode ser estudado, copiado e reaproveitado, desde que o aviso de autoria seja mantido.
+
 ---
 
 <sub>Feito por **Matheus Pinheiro** ([@kiwizitos](https://github.com/kiwizitos)) · [Portfólio](https://kiwizitos.vercel.app) · [LinkedIn](https://linkedin.com/in/kiwizitos)</sub>

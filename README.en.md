@@ -58,6 +58,10 @@ flutter run
 
 To run it on a current Flutter version, update the `sdk` constraint in `pubspec.yaml` to Dart 3 and upgrade the dependencies.
 
+## License
+
+Code under the [MIT License](LICENSE): it can be studied, copied and reused as long as the copyright notice is kept.
+
 ---
 
 <sub>Made by **Matheus Pinheiro** ([@kiwizitos](https://github.com/kiwizitos)) · [Portfolio](https://kiwizitos.vercel.app) · [LinkedIn](https://linkedin.com/in/kiwizitos)</sub>
